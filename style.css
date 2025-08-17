@@ -1,0 +1,86 @@
+*{
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    margin: 0;
+    height: 100vh;
+    background: radial-gradient(circle at top left, #1a1a2e, #16213e);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-container{
+    padding: 20px;
+}
+
+.neon-form{
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 40px 30px;
+    border-radius: 16px;
+    box-shadow: 0 0 30px #00ffe0aa;
+    backdrop-filter: blur (15px);
+    width: 100%;
+    max-width: 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    animation: fadeIn 1s ease;
+}
+
+.neon-form h2{
+    text-align: center;
+    color: #ffffff;
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+}
+
+.neon-form input{
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1em;
+    background-color: #111;
+    color: #0ff;
+    outline: none;
+    box-shadow: 0 0 8px #00fff7;
+    transition: 0.3s ease;
+}
+
+.neon-form input::placeholder{
+    color: #0ff7;
+}
+
+.neon-form input:focus{
+    box-shadow: 0 0 12px #00fff7, 0 0 20px #00ffcc;
+}
+
+.neon-form button{
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #00f7ff, #00ffcc);
+    color: #000;
+    font-weight: bold;
+    font-size: 1em;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 0 10px #00fff7;
+}
+
+.neon-form button:hover{
+    box-shadow: 0 0 20px #00fff7, 0 0 30px #00ffc3;
+}
+
+    @keyframes fadeIn {
+        from{
+            opacity: 0;
+            transform: translateY(40px);
+        }
+        to{
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
